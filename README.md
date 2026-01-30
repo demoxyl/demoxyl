@@ -1,5 +1,5 @@
 # Hello, I'm Ademola Oyeleke 👋
-### Senior Solution Architect | Full-Stack Security & AI Engineer 🛡️🤖
+### Solution Architect | Full-Stack Security & AI Engineer 🛡️🤖
 
 I am a **Microsoft Certified Solutions Architect Expert (AZ-305)** and **ISC2 Certified Cybersecurity** professional. I bridge the gap between high-level enterprise architecture and low-level full-stack implementation. Currently pursuing an **MSc in Software Engineering** at Quantic School of Business & Technology.
 
